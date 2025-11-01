@@ -1,0 +1,29 @@
+Hướng dẫn thêm ảnh background Hero Section:
+
+1. Chọn ảnh cô dâu chú rể chất lượng cao
+   - Kích thước đề nghị: 1920x1080 hoặc lớn hơn
+   - Format: JPG hoặc WebP (để tối ưu performance)
+   - Tông màu: Trắng, đen, xanh lá sẽ phù hợp với color scheme
+
+2. Lưu file với tên: hero-background.jpg
+   
+3. Đặt file vào thư mục: /public/
+
+4. Mở file: app/page.tsx
+
+5. Tìm dòng 10-15 và bỏ comment Image component:
+   <Image
+     src="/hero-background.jpg"
+     alt="Wedding Background"
+     fill
+     className="object-cover"
+     priority
+   />
+
+6. Xóa hoặc comment dòng placeholder gradient (dòng 16):
+   <div className="absolute inset-0 bg-gradient-to-br from-gray-100 via-white to-green-50"></div>
+
+Tips:
+- Overlay màu đen 30% (bg-black/30) đã được thêm để text dễ đọc hơn
+- Bạn có thể điều chỉnh độ opacity của overlay tại dòng 20
+- Text màu trắng với drop-shadow sẽ nổi bật trên ảnh nền

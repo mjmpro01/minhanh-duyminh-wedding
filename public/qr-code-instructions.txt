@@ -1,0 +1,28 @@
+Hướng dẫn thêm QR Code:
+
+Bạn cần tạo 2 QR code riêng biệt cho 2 sự kiện:
+
+1. Tạo QR code tại: https://www.qr-code-generator.com/ hoặc https://www.qrcode.com/en/
+
+2. Tạo 2 file QR code:
+   - qr-groom.png (cho đám cưới nhà trai)
+   - qr-bride.png (cho đám cưới nhà gái)
+
+3. Đặt 2 file vào thư mục: /public/
+
+4. Mở file: components/QRChatBubble.tsx
+
+5. Tìm dòng 141-147 và bỏ comment Image component:
+   /* Uncomment when you have actual QR code */
+   <Image
+     src={openEvent === "groom" ? "/qr-groom.png" : "/qr-bride.png"}
+     alt={`QR Code ${events[openEvent].title}`}
+     width={250}
+     height={250}
+     className="w-full h-auto"
+   />
+
+6. Comment hoặc xóa placeholder div (dòng 120-140)
+
+Kích thước đề nghị: 500x500 pixels hoặc lớn hơn
+Format: PNG với nền trắng
